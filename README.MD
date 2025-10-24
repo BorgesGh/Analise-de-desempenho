@@ -12,3 +12,6 @@ O problema em si corresponde a:
 Obs.: O Desafio não contabilizou o tempo de leitura, apenas a execução do algoritmo em si.
 
 ## Resultados
+
+<img src="./resultados/Figure_1.png">
+Analisando a figura é possível concluir, como previsto, que o C é a linguagem mais rápida dentre as outras. Isso se dá por conta que o C é mais próxima da linguagem de máquina, sende necessária a manipulação de ponteiros e dentre outras coisas.
